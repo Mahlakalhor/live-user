@@ -8,6 +8,9 @@ body{
     background-color: rgba(248,249,253,1);
     justify-content: center;
     align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 main{
     width: 300px;
@@ -15,27 +18,32 @@ main{
     display: flex;
     flex-direction: column;
     font-family: sans-serif,'Roboto';
-    border-radius: 5px;
+    border-radius: 8px;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+    font-size: 12px;
 }
-.header{
-    background-color: rgb(62,87,129);
-    padding: 30px 20px;
+.header{ 
+    background-color: rgb(62,87,219);
+    padding: 20px 15px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 9px;
     border-top-left-radius: 5px ;
     border-top-right-radius: 5px ;
+    color: aliceblue;
+
 }
 .profiles{
     display: flex;
     flex-direction: column;
+    background-color: rgb(255,255,255);
+    overflow: auto;
 }
 .profile{
     display: flex;
     flex-direction: row;
     padding: 20px;
-    background-color: rgb(255,255,255);
-    border-bottom: 1px solid black;
+    border-bottom: 1px solid rgb(152, 151, 151);
     gap: 20px;
 }
 img{
@@ -44,7 +52,7 @@ img{
     height: 50px;
 }
 p{
-    font-size: 12px;
+    font-size: small;
     margin-top: 6px;
 }
 input{
